@@ -12,7 +12,9 @@ jobs:
         if: ${{ github.event_name == 'push' }}
         runs-on: ubuntu-latest
         permissions:
-            contents: read
+            contents: write
+            issues: write
+            pull-requests: write
             id-token: write # required for octo-sts to mint a token via OIDC
         outputs:
             release_created: ${{ steps.release.outputs.release_created }}
@@ -20,6 +22,7 @@ jobs:
         steps:
             - name: Mint scoped token via octo-sts
               id: sts-release
+              if: vars.OCTO_STS_ENABLED == 'true'
               uses: octo-sts/action@f603d3be9d8dd9871a265776e625a27b00effe05 # v1.1.1
               with:
                   scope: contena-cms/dive
@@ -28,10 +31,7 @@ jobs:
               id: release
               uses: googleapis/release-please-action@v4
               with:
-                  # short-lived token from octo-sts (trust policy in
-                  # .github/chainguard/release.sts.yaml) so the created Release PR
-                  # triggers the CI checks
-                  token: ${{ steps.sts-release.outputs.token }}
+                  token: ${{ steps.sts-release.outputs.token || github.token }}
                   config-file: release-please-config.json
                   manifest-file: .release-please-manifest.json
 
@@ -41,6 +41,9 @@ jobs:
     # ancestor last had a report.
     coverage:
         if: ${{ github.event_name == 'push' }}
+        permissions:
+            contents: read
+            id-token: write
         runs-on: ubuntu-latest
         steps:
             - name: Checkout
@@ -64,7 +67,7 @@ jobs:
               uses: codecov/codecov-action@v5
               with:
                   files: ./coverage/coverage-final.json
-                  token: ${{ secrets.CODECOV_TOKEN }}
+                  use_oidc: true
                   fail_ci_if_error: true
 
     publish:
