@@ -1,0 +1,67 @@
+# Changelog
+
+## [4.1.0](https://github.com/shopware/dive/compare/v4.0.2...v4.1.0) (2026-10-02)
+
+
+### 🚀 Features
+
+* change draco loader to gltf version. ([#256](https://github.com/shopware/dive/issues/256)) ([f1b0443](https://github.com/shopware/dive/commit/f1b044381475b8415610922a83652c0f03bf970c))
+* change how bytecode is transformed in vite build. ([#258](https://github.com/shopware/dive/issues/258)) ([f140fa5](https://github.com/shopware/dive/commit/f140fa564e84908c14843bea534625065ef1dd4a))
+* **components:** add SoftShadowComponent. ([#252](https://github.com/shopware/dive/issues/252)) ([3a7a2f1](https://github.com/shopware/dive/commit/3a7a2f164e956552707664b1cc78d40452bcac99))
+* remove choosing specific decoder version and instead let system capabilities decide. ([#257](https://github.com/shopware/dive/issues/257)) ([bec4114](https://github.com/shopware/dive/commit/bec41145be838a224fe088975a11b446002a768c))
+
+
+### 🐛 Bug Fixes
+
+* **node:** ignore own geometry in dropIt raycast. ([#254](https://github.com/shopware/dive/issues/254)) ([2274912](https://github.com/shopware/dive/commit/22749121140b1283d6a6f6c16ef5dcbac5ecee5b))
+
+## [4.0.2](https://github.com/shopware/dive/compare/v4.0.1...v4.0.2) (2026-09-18)
+
+
+### 🐛 Bug Fixes
+
+* grid floor jitter ([#246](https://github.com/shopware/dive/issues/246)) ([5247d37](https://github.com/shopware/dive/commit/5247d3789c6130451a46adeeecdc48c1a3ae7cbb))
+* **state:** change scene object behaviour with cameras. ([#244](https://github.com/shopware/dive/issues/244)) ([d2b40b0](https://github.com/shopware/dive/commit/d2b40b01a6002fb6676c683e9fd6fa10eb06fde4))
+
+## [4.0.1](https://github.com/shopware/dive/compare/v4.0.0...v4.0.1) (2026-09-16)
+
+
+### 🐛 Bug Fixes
+
+* correctly focus objects after load. ([#241](https://github.com/shopware/dive/issues/241)) ([c325cb7](https://github.com/shopware/dive/commit/c325cb7909b4f376c2a1485642c2dcaac4d36a11))
+
+## [4.0.0](https://github.com/shopware/dive/compare/v3.1.0...v4.0.0) (2026-09-09)
+
+
+### ⚠ BREAKING CHANGES
+
+* change aimAt to lookAt to fit threejs standards. ([#237](https://github.com/shopware/dive/issues/237))
+* Component system ([#232](https://github.com/shopware/dive/issues/232))
+* State plugin refactor ([#227](https://github.com/shopware/dive/issues/227))
+
+### 🚀 Features
+
+* change aimAt to lookAt to fit threejs standards. ([#237](https://github.com/shopware/dive/issues/237)) ([b05dd61](https://github.com/shopware/dive/commit/b05dd61cc9b76f0c03766b431b00d3d6b86ed099))
+* Component system ([#232](https://github.com/shopware/dive/issues/232)) ([d5969f5](https://github.com/shopware/dive/commit/d5969f549ecdc8f20cf4b2520e90ae8b1e7c7d93))
+* State plugin refactor ([#227](https://github.com/shopware/dive/issues/227)) ([053f333](https://github.com/shopware/dive/commit/053f3332d95f4326370756265688babd0b1280b3))
+
+
+### 🐛 Bug Fixes
+
+* add animations correctly to exported model. ([#236](https://github.com/shopware/dive/issues/236)) ([2a5b937](https://github.com/shopware/dive/commit/2a5b937e6702f7aa318e9a502e4882f4ea13fe8b))
+
+## [3.1.0](https://github.com/shopware/dive/compare/v3.0.11...v3.1.0) (2026-08-06)
+
+
+### 🚀 Features
+
+* add context loss protection by limiting active dive instances. ([#213](https://github.com/shopware/dive/issues/213)) ([792f331](https://github.com/shopware/dive/commit/792f33101032a6c8455bb19b5640fbed575fe20c))
+* add own SpriteText class. remove three-spritetext dependency. ([#222](https://github.com/shopware/dive/issues/222)) ([245b335](https://github.com/shopware/dive/commit/245b335e06d3959e2c3c7bb8767a59406b01622e))
+* add release please setup. ([#212](https://github.com/shopware/dive/issues/212)) ([56ca9dd](https://github.com/shopware/dive/commit/56ca9dd63789ed901cd042b23f014510bf05f92e))
+* change naming from "pov" to "camera". ([#220](https://github.com/shopware/dive/issues/220)) ([181b64b](https://github.com/shopware/dive/commit/181b64b3e682a86981c6f2fa1702684e31b74c20))
+* QuickView Dive states ([#226](https://github.com/shopware/dive/issues/226)) ([d861a5b](https://github.com/shopware/dive/commit/d861a5b27fe0e7074f06d2cc667186855ac5b77b))
+
+
+### 🐛 Bug Fixes
+
+* change environment saving in HDR Environment. ([#221](https://github.com/shopware/dive/issues/221)) ([9d6ee19](https://github.com/shopware/dive/commit/9d6ee19f0eed07ae0eccc88f7024313d7608c931))
